@@ -1,0 +1,111 @@
+ html {
+  height: auto;
+  min-height: 100vh;
+  overflow-y: auto;
+}
+.page-wrapper {
+  min-height: 100vh;
+  overflow-y: auto;
+}
+
+.donors-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+h2 {
+  text-align: center;
+  color: #b30000;
+  margin-bottom: 20px;
+}
+
+.donor-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.donor-form input,
+.donor-form button {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.donor-form button {
+  background-color: #b30000;
+  color: white;
+  border: none;
+  grid-column: span 2;
+  cursor: pointer;
+}
+
+.donor-form button:hover {
+  background-color: #990000;
+}
+
+.donor-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 20px;
+}
+
+.donor-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 10px;
+  background-color: #fff4f4;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.donor-card h3 {
+  margin-top: 0;
+  color: #b30000;
+}
+
+.donor-card p {
+  margin: 5px 0;
+}
+
+.actions {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.actions button {
+  padding: 6px 10px;
+  font-size: 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.actions button:first-child {
+  background-color: #0066cc;
+  color: white;
+}
+
+.actions button:last-child {
+  background-color: #cc0000;
+  color: white;
+}
+.search-filters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.search-filters input {
+  flex: 1;
+  min-width: 220px;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}

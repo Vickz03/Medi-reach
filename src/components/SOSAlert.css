@@ -1,0 +1,32 @@
+.sos-container {
+    padding: 40px;
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+    border: 2px solid #ff5252;
+    border-radius: 12px;
+    background-color: #fff0f0;
+  }
+  
+  .sos-button {
+    background-color: #d32f2f;
+    color: white;
+    font-size: 20px;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background 0.3s;
+  }
+  
+  .sos-button:hover {
+    background-color: #b71c1c;
+  }
+  
+  .success-msg {
+    margin-top: 20px;
+    color: #388e3c;
+    font-weight: bold;
+  }
+  
